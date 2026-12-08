@@ -1,0 +1,3 @@
+Algorithm,Runs,Average Time (ms),Energy Cost,Path Length,Nodes Expanded,Nodes Generated,Max Frontier
+UCS,100,0.578592,14,10,249,317,78
+A*,100,0.189949,14,10,61,160,100
